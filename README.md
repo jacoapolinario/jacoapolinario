@@ -10,10 +10,5 @@ I'm Jacó, Backend Developer and Software Engineering student.
 - 💙 Love it: Back-end development
 - 👨‍💻 My development stack at the moment: Node.Js, Javascript, Typescript, PostgreSQL, HTML/CSS
 
-<a href="https://github.com/anuraghazra/github-readme-stats">
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=jacoappolinario&show_icons=true&count_private=true&theme=algolia&hide=issues" />
-</a>
-<a href="https://github.com/anuraghazra/github-readme-stats">
-  <img align="center" src="github-stats-extended.vercel.app/api?username=jacoappolinario&layout=compact&theme=algolia" />
-</a>
+[![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=jacoappolinario)](https://github.com/stats-organization/github-stats-extended)
 
