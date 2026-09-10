@@ -10,5 +10,5 @@ I'm Jacó, Backend Developer and Software Engineering student.
 - 💙 Love it: Back-end development
 - 👨‍💻 My development stack at the moment: Node.Js, Javascript, Typescript, PostgreSQL, HTML/CSS
 
-[![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=jacoappolinario)](https://github.com/stats-organization/github-stats-extended)
+[![Jacó's GitHub stats](https://github-stats-extended.vercel.app/api?username=jacoappolinario&include_all_commits=true)](https://github.com/stats-organization/github-stats-extended)
 
