@@ -49,8 +49,8 @@ GET /api/v1/developers/jaco HTTP/1.1
 <div align="center">
  
 <a href="https://github.com/stats-organization/github-stats-extended">
-  <img height="170" src="https://github-stats-extended.vercel.app/api?username=jacoappolinario&include_all_commits=true&show_icons=true&theme=tokyonight&hide_border=true" alt="Jacó's GitHub stats" />
-  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=jacoappolinario&layout=compact&theme=tokyonight&hide_border=true" alt="Jacó's top languages" />
+  <img height="170" src="https://github-stats-extended.vercel.app/api?username=jacoapolinario&include_all_commits=true&show_icons=true&theme=tokyonight&hide_border=true" alt="Jacó's GitHub stats" />
+  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=jacoapolinario&layout=compact&theme=tokyonight&hide_border=true" alt="Jacó's top languages" />
 </a>
  
 </div>
